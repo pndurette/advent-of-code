@@ -20,3 +20,4 @@ _Disclaimer:_ the quality and seriousness of these solutions can vary.
 * [day3](2023/day3) [[:link:](https://adventofcode.com/2023/day/3)]: [[python](2023/day3/python)] 
 ## [2026](2026)
 * [day1](2026/day1) [[:link:](https://adventofcode.com/2026/day/1)]: [[python](2026/day1/python)] 
+* [day2](2026/day2) [[:link:](https://adventofcode.com/2026/day/2)]: [[python](2026/day2/python)] 
